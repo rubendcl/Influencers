@@ -158,5 +158,5 @@ metricas %>%
 
 ### Lectura correcta
 
-La exactitud se calculó sobre el 20% de perfiles que no participó en el ajuste de evaluación. Los escenarios muestran asociaciones condicionales, no efectos causales. Use el ranking como filtro de priorización y acompañe toda decisión real con revisión humana, control de sesgos y evidencia temporal.
+La exactitud se calculó sobre el 20% de perfiles que no participó en el ajuste de evaluación. Los escenarios muestran asociaciones condicionales, no efectos causales. Use el ranking como filtro de priorización y acompañe toda decisión real con revisión humana, control de sesgos y evidencia temporal. En el ranking de influenciadores se priorizan perfiles; en el de seguidores se identifican seguidores de valor. Una probabilidad alta no garantiza resultados ni demuestra causalidad.
 
